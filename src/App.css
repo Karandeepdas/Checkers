@@ -1,0 +1,66 @@
+body,html{
+  margin:0;
+}
+.btn{
+  width: 46px;
+  height: 44px;
+  border: solid black;
+}
+.matrix{
+  width: 380px;
+  
+  display:flex;
+  flex-direction: column;
+  border:solid;
+  justify-content: space-between;
+  background-color: grey;
+}
+.row{
+  display: flex;
+  justify-content: space-evenly;
+}
+.btn {
+  width: 62px;
+  height: 60px;
+  border: none;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.light-square {
+  background-color: #f0d9b5; 
+}
+
+.dark-square {
+  background-color:#3f5079;
+}
+
+.black-piece {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.white-piece {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: white;
+  border: 2px solid black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.valid-move {
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  background-color: green;
+}
